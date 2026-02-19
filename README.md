@@ -11,9 +11,9 @@ This research investigates the relationship between national wealth (GDP per cap
     * Residual Analysis (Q-Q plots, Histograms) to validate normality and homoscedasticity assumptions.
 
 ## Key Findings
-* [cite_start]**GDP is Significant:** Log GDP per capita is a statistically significant predictor of happiness ($p < 0.001$)[cite: 251, 280].
-* **The "Amplifier" Effect:** Social support significantly amplifies the impact of GDP. [cite_start]Countries with high social support show a strong, steep correlation between wealth and happiness[cite: 361].
-* [cite_start]**Inequality in Low Support:** In countries with low social support (bottom 30%), the relationship between money and happiness is weaker and more volatile ($R^2$ is lower)[cite: 348, 416].
+* **GDP is Significant:** Log GDP per capita is a statistically significant predictor of happiness ($p < 0.001$)[cite: 251, 280].
+* **The "Amplifier" Effect:** Social support significantly amplifies the impact of GDP. Countries with high social support show a strong, steep correlation between wealth and happiness[cite: 361].
+* **Inequality in Low Support:** In countries with low social support (bottom 30%), the relationship between money and happiness is weaker and more volatile ($R^2$ is lower)[cite: 348, 416].
 
 ## Full Report
 [Click here to view the full statistical report (PDF)](Final_Report2.pdf)
